@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+:root {
+  --bg-espresso: #15100d;
+  --bg-surface: #211915;
+  --bg-surface-subtle: #1b1511;
+  --bg-surface-hover: #29201b;
+  --border-cocoa: #312620;
+  --border-cocoa-strong: #46362d;
+
+  --ink-oat: #f4ece4;
+  --ink-secondary: #c2b5a9;
+  --ink-muted: #9e8e80;
+
+  --accent-crema: #df934e;
+  --accent-crema-hover: #eab06d;
+  --accent-roast: #8c5931;
+
+  --state-open-bg: rgba(103, 175, 134, 0.16);
+  --state-open-border: rgba(132, 204, 162, 0.35);
+  --state-open-ink: #84cca2;
+
+  --state-closed-bg: rgba(224, 122, 95, 0.16);
+  --state-closed-border: rgba(224, 122, 95, 0.38);
+  --state-closed-ink: #f09278;
+
+  --state-iced-bg: rgba(123, 178, 201, 0.15);
+  --state-iced-border: rgba(123, 178, 201, 0.35);
+  --state-iced-ink: #8ec5dc;
+
+  --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-espresso);
+    color: var(--ink-oat);
+    font-family: var(--font-ui);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color-scheme: dark;
+    caret-color: var(--accent-crema);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--bg-espresso);
+    color: var(--ink-oat);
+    overscroll-behavior-y: none;
+  }
+
+  ::selection {
+    background-color: rgba(223, 147, 78, 0.32);
+    color: var(--ink-oat);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-crema);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--bg-espresso);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-cocoa-strong);
+    border-radius: 999px;
+  }
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-bottom {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+.safe-top {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

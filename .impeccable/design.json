@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "SilverCoffee — Kissaten Ring",
+  "mode": "operate",
+  "seedReference": "seed:c81a467cd91939df",
+  "tokens": {
+    "colors": {
+      "bgEspresso": "#15100D",
+      "bgSurface": "#211915",
+      "bgSurfaceSubtle": "#1B1511",
+      "bgSurfaceHover": "#29201B",
+      "borderCocoa": "#312620",
+      "borderCocoaStrong": "#46362D",
+      "inkOat": "#F4ECE4",
+      "inkSecondary": "#C2B5A9",
+      "inkMuted": "#9E8E80",
+      "accentCrema": "#DF934E",
+      "accentRoast": "#8C5931",
+      "stateOpenInk": "#84CCA2",
+      "stateClosedInk": "#F09278",
+      "stateIcedInk": "#8EC5DC"
+    },
+    "fonts": {
+      "ui": "Plus Jakarta Sans",
+      "numeric": "IBM Plex Mono"
+    }
+  }
+}

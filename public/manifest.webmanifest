@@ -1,0 +1,18 @@
+{
+  "name": "SilverCoffee — Guided Brew Timer",
+  "short_name": "SilverCoffee",
+  "description": "Mobile pour-over and immersion coffee brewing timer with live scale targets, valve cues, and troubleshooting.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#15100D",
+  "theme_color": "#15100D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
