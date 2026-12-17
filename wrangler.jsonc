@@ -5,5 +5,11 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "coffee.ginryuu.com",
+      "custom_domain": true
+    }
+  ]
 }
