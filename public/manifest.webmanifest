@@ -3,16 +3,29 @@
   "short_name": "SilverCoffee",
   "description": "Mobile pour-over and immersion coffee brewing timer with live scale targets, valve cues, and troubleshooting.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#15100D",
   "theme_color": "#15100D",
   "orientation": "portrait",
   "icons": [
     {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
       "src": "/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
